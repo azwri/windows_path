@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=59.6", "wheel"]
+requires = ["setuptools>=59.6,<70", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,8 +8,7 @@ version = "0.1.0"
 description = "Manage the Windows user PATH environment variable from Python or the command line."
 readme = "README.md"
 requires-python = ">=3.6"
-authors = [{ name = "Windows PATH Maintainers" }]
-license = { text = "MIT" }
+authors = [{ name = "azwri", email = "azwri@example.com" }]
 keywords = ["windows", "path", "environment", "cli"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -29,8 +28,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yourusername/windows_path"
-Repository = "https://github.com/yourusername/windows_path"
+Homepage = "https://github.com/azwri/windows_path"
+Repository = "https://github.com/azwri/windows_path"
+Issues = "https://github.com/azwri/windows_path/issues"
 
 [project.scripts]
 "windows_path" = "windows_path.cli:main"

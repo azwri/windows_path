@@ -1,5 +1,10 @@
 # windows_path
 
+![Twitter Follow](https://img.shields.io/twitter/follow/Al_Azwari?label=Follow&style=social)
+[![Downloads](https://pepy.tech/badge/windows-path)](https://pepy.tech/project/windows-path) 
+![PyPI - Python Version](https://img.shields.io/pypi/pyversions/windows-path?style=plastic) 
+[![PyPI version](https://badge.fury.io/py/windows-path.svg)](https://badge.fury.io/py/windows-path)
+
 Manage the Windows user `PATH` environment variable from Python or the command line.
 
 ## Features
@@ -15,8 +20,16 @@ Manage the Windows user `PATH` environment variable from Python or the command l
 
 ## Installation
 
+Install from PyPI:
+
 ```powershell
 pip install windows_path
+```
+
+Or with uv:
+
+```powershell
+uv add windows_path
 ```
 
 To build and install from this repository:
